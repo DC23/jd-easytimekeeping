@@ -198,20 +198,6 @@
 * Analogue clock styles
 */
 
-/* The defaults to the classic 10:10 position, and indicate the variables exposed via the HBS template to the JS logic. */
-.etk-analogue-clock {
-  --size: 200px;
-  --hour-rotation: 305deg;
-  --minute-rotation: 60deg;
-  --dial-color: rgba(245, 245, 245, 1);
-  --dial-outline-color: rgba(0, 0, 0, 0.15);
-  --dial-drop-shadow-color: rgba(0, 0, 0, 0.18);
-  --hour-hand-color: rgb(238, 200, 80);
-  --minute-hand-color: rgb(238, 200, 80);
-  --tick-color: rgba(0, 0, 0, 0.5);
-  --dial-image: none;
-}
-
 /* Clock face */
 .etk-analogue-clock {
   position: relative;
@@ -226,7 +212,6 @@
     /* thin rim */
     0 5px 16px var(--dial-drop-shadow-color);
   /* soft drop shadow */
-  box-sizing: border-box;
 }
 
 /* 12 o'clock tick (top), used as reference marker */
