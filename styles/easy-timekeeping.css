@@ -228,7 +228,7 @@
 */
 
 /* The defaults to the classic 10:10 position, and indicate the variables exposed via the HBS template to the JS logic. */
-.clock {
+.etk-analogue-clock {
   --size: 200px;
   --hour-rotation: 305deg;
   --minute-rotation: 60deg;
@@ -242,7 +242,7 @@
 }
 
 /* Clock face */
-.clock {
+.etk-analogue-clock {
   position: relative;
   width: var(--size);
   height: var(--size);
@@ -259,7 +259,7 @@
 }
 
 /* 12 o'clock tick (top), used as reference marker */
-.clock::before {
+.etk-analogue-clock::before {
   content: "";
   position: absolute;
   top: calc(var(--size) * 0.04);
@@ -272,7 +272,7 @@
 }
 
 /* Centre pivot */
-.clock::after {
+.etk-analogue-clock::after {
   content: "";
   position: absolute;
   top: 50%;
@@ -286,7 +286,7 @@
 }
 
 /* Shared hand styles */
-.clock__hand {
+.etk-analogue-clock__hand {
   position: absolute;
   bottom: 50%;
   /* hands grow upward from the centre */
@@ -296,7 +296,7 @@
 }
 
 /* Hour hand */
-.clock__hand--hour {
+.etk-analogue-clock__hand--hour {
   width: 5px;
   height: calc(var(--size) * 0.275);
   margin-left: -2.5px;
@@ -307,7 +307,7 @@
 }
 
 /* Minute hand */
-.clock__hand--minute {
+.etk-analogue-clock__hand--minute {
   width: 3px;
   height: calc(var(--size) * 0.375);
   margin-left: -1.5px;
