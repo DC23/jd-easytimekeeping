@@ -211,7 +211,6 @@
     0 0 0 3px var(--dial-outline-color),
     /* thin rim */
     0 5px 16px var(--dial-drop-shadow-color);
-  /* soft drop shadow */
 }
 
 /* 12 o'clock tick (top), used as reference marker */
