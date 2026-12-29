@@ -15,6 +15,7 @@ export class SetTimeApplication extends HandlebarsApplicationMixin(ApplicationV2
             icon: 'fa-solid fa-clock',
             title: 'JDTIMEKEEPING.SetTime.title',
             width: 500,
+            contentClasses: ['standard-form'],
         },
         form: {
             handler: SetTimeApplication.#onSubmit,

@@ -12,7 +12,6 @@
 }
 
 .checkbox-item label {
-  display: inline-block;
   width: 100px;
   text-align: right;
 }
@@ -41,23 +40,11 @@
 }
 
 
-.flexshrink {
-  flex: 0 1;
-}
-
 
 .flex-align-center {
   align-self: center;
 }
 
-
-.hidden {
-  display: none;
-}
-
-.etk-dialog {
-  padding: 0;
-}
 
 /**
  * UI Panel specific styles
@@ -156,36 +143,10 @@
 
 .etk-clock-panel .etk-clock-entry {
   display: flex;
-  flex-wrap: nowrap;
-  flex-direction: row;
-  align-items: center;
-  height: 44px;
-  border-radius: 5px 22px 22px 5px;
-  border-right: none;
 
   /* Add a little space in between the clocks */
   margin-right: 1px;
   margin-left: 1px;
-
-  &.hidden {
-    display: none;
-  }
-
-  .etk-name-section {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 0 4px 2px 8px;
-    overflow-y: hidden;
-
-    .name {
-      align-items: center;
-      cursor: initial;
-      display: flex;
-      justify-content: end;
-    }
-  }
 
   .etk-clock {
     cursor: pointer;
@@ -193,9 +154,6 @@
     height: 44px;
 
     --spoke-width: 2px;
-
-    align-self: center;
-    aspect-ratio: 1 / 1;
 
     --filled-ratio: calc(var(--filled) / var(--areas) * 1turn);
     background: conic-gradient(var(--clock-color) var(--filled-ratio), var(--background) var(--filled-ratio) 1turn);
@@ -227,20 +185,6 @@
 * Analogue clock styles
 */
 
-/* The defaults to the classic 10:10 position, and indicate the variables exposed via the HBS template to the JS logic. */
-.etk-analogue-clock {
-  --size: 200px;
-  --hour-rotation: 305deg;
-  --minute-rotation: 60deg;
-  --dial-color: rgba(245, 245, 245, 1);
-  --dial-outline-color: rgba(0, 0, 0, 0.15);
-  --dial-drop-shadow-color: rgba(0, 0, 0, 0.18);
-  --hour-hand-color: rgb(238, 200, 80);
-  --minute-hand-color: rgb(238, 200, 80);
-  --tick-color: rgba(0, 0, 0, 0.5);
-  --dial-image: none;
-}
-
 /* Clock face */
 .etk-analogue-clock {
   position: relative;
@@ -254,8 +198,6 @@
     0 0 0 3px var(--dial-outline-color),
     /* thin rim */
     0 5px 16px var(--dial-drop-shadow-color);
-  /* soft drop shadow */
-  box-sizing: border-box;
 }
 
 /* 12 o'clock tick (top), used as reference marker */
