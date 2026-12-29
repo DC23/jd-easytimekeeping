@@ -40,10 +40,6 @@
 }
 
 
-.flexshrink {
-  flex: 0 1;
-}
-
 
 .flex-align-center {
   align-self: center;
