@@ -156,36 +156,10 @@
 
 .etk-clock-panel .etk-clock-entry {
   display: flex;
-  flex-wrap: nowrap;
-  flex-direction: row;
-  align-items: center;
-  height: 44px;
-  border-radius: 5px 22px 22px 5px;
-  border-right: none;
 
   /* Add a little space in between the clocks */
   margin-right: 1px;
   margin-left: 1px;
-
-  &.hidden {
-    display: none;
-  }
-
-  .etk-name-section {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 0 4px 2px 8px;
-    overflow-y: hidden;
-
-    .name {
-      align-items: center;
-      cursor: initial;
-      display: flex;
-      justify-content: end;
-    }
-  }
 
   .etk-clock {
     cursor: pointer;
@@ -193,9 +167,6 @@
     height: 44px;
 
     --spoke-width: 2px;
-
-    align-self: center;
-    aspect-ratio: 1 / 1;
 
     --filled-ratio: calc(var(--filled) / var(--areas) * 1turn);
     background: conic-gradient(var(--clock-color) var(--filled-ratio), var(--background) var(--filled-ratio) 1turn);
