@@ -106,6 +106,10 @@ If you don't want to mess around with world scripts, then as GM you can register
 
 `oldTime` and `time` (or `data.oldTime` & `data.time` in a world script) are [`timeAugmented`](./documentation/timekeeper.md#timeaugmented) objects.
 
+## Custom CSS
+
+From version 1.7.0, all of the module's CSS class names start with `etk-`. If your custom CSS stopped working after updating, see the [1.7.0 release notes](https://github.com/DC23/jd-easytimekeeping/releases/tag/v1.7.0) for the full list of old and new names.
+
 ## A Few Thanks
 
 I'd like to thank a few projects and communities, without whom this project probably wouldn't exist.
