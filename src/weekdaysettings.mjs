@@ -154,13 +154,14 @@ class WeekdaySettings extends FormApplication {
 
     #updateDayElements (delegateTarget, daysPerWeek) {
         weekdays.forEach((name, i) => {
-            let element = $(delegateTarget).find(`[name=${name.toLowerCase()}]`).parent()
-            if (element && element.length) {
-                element = element[0]
-                if (i >= daysPerWeek) element.style.display = 'none'
-                else element.style.display = 'flex'
-            }
+            $(delegateTarget)
+                .find(`[name=${name.toLowerCase()}]`)
+                .parent()
+                .toggleClass('hidden', i >= daysPerWeek)
         })
+
+        // the window height is fixed when it opens, so refit it to the visible rows
+        this.setPosition({ height: 'auto' })
     }
 
     async _handleResetButtonClicked (event) {
