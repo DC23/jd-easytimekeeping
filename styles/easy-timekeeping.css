@@ -1,4 +1,4 @@
-.grid-two-by-two {
+.etk-grid-two-by-two {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   grid-template-rows: repeat(2, 1fr);
@@ -6,17 +6,17 @@
   margin-bottom: 7px;
 }
 
-.checkbox-item {
+.etk-checkbox-item {
   display: flex;
   align-items: center;
 }
 
-.checkbox-item label {
+.etk-checkbox-item label {
   width: 100px;
   text-align: right;
 }
 
-.checkbox-item input {
+.etk-checkbox-item input {
   margin-right: 10px;
 }
 
@@ -25,7 +25,7 @@
   margin: 5px;
 }
 
-.margin-top {
+.etk-margin-top {
   margin-top: 5px;
 }
 
