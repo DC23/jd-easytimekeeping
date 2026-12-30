@@ -35,7 +35,7 @@
   margin-top: 5px;
 }
 
-.receive-pointer-events {
+.etk-receive-pointer-events {
   pointer-events: initial;
 }
 
@@ -49,7 +49,7 @@
 /**
  * UI Panel specific styles
  */
-.ui-panel {
+.etk-ui-panel {
   /* Set the left and right margins to align with the player panel */
   margin-left: 15px;
   /* margin-right: 5px; */
@@ -68,7 +68,7 @@
 }
 
 /* Fix window & scheme color */
-.ui-panel.floating {
+.etk-ui-panel.etk-floating {
   /* background: var(--background-color); */
   background: black;
   padding: 0.1em;
@@ -93,7 +93,7 @@
 /**
  * Element fade when hovered/focused
  */
-.fade-element {
+.etk-fade-element {
   opacity: var(--opacity-focus);
   transition: opacity 0.5s ease-in-out;
 }
@@ -101,7 +101,7 @@
 /**
  * Element fade when not hovered/focused
  */
-.fade-element:not(:hover) {
+.etk-fade-element:not(:hover) {
   opacity: var(--opacity-no-focus);
 }
 
