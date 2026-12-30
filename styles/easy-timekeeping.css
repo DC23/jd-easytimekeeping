@@ -59,7 +59,7 @@
   border: 1px solid black;
   padding: 0.2em;
 
-  background: var(--background-color);
+  background: var(--etk-background-color);
 
   display: flex;
   justify-content: center;
@@ -69,20 +69,20 @@
 
 /* Fix window & scheme color */
 .etk-ui-panel.etk-floating {
-  /* background: var(--background-color); */
+  /* background: var(--etk-background-color); */
   background: black;
   padding: 0.1em;
   margin: 0;
 }
 
 [id^=jd-et-uipanel] .window-header {
-  /* background: var(--background-color); */
+  /* background: var(--etk-background-color); */
   background: black;
   border: 0px;
 }
 
 [id^=jd-et-uipanel] .window-content {
-  background: var(--background-color);
+  background: var(--etk-background-color);
   padding: 0.5rem;
   /*  It inherits 1rem, but it's too much. */
 }
@@ -94,7 +94,7 @@
  * Element fade when hovered/focused
  */
 .etk-fade-element {
-  opacity: var(--opacity-focus);
+  opacity: var(--etk-opacity-focus);
   transition: opacity 0.5s ease-in-out;
 }
 
@@ -102,7 +102,7 @@
  * Element fade when not hovered/focused
  */
 .etk-fade-element:not(:hover) {
-  opacity: var(--opacity-no-focus);
+  opacity: var(--etk-opacity-no-focus);
 }
 
 /**
@@ -110,18 +110,18 @@
  */
 .etk-time-button-container {
   i {
-    color: var(--color);
+    color: var(--etk-color);
   }
 
   i:hover {
-    color: var(--hover-color);
+    color: var(--etk-hover-color);
     transform: scale(1.4);
   }
 
   i:active {
-    color: var(--click-color);
+    color: var(--etk-click-color);
     transform: scale(0.9);
-    text-shadow: 0 0 8px var(--color);
+    text-shadow: 0 0 8px var(--etk-color);
   }
 }
 
