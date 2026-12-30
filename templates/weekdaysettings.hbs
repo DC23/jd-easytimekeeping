@@ -1,5 +1,5 @@
 {{#*inline "dayPartial"}}
-<div class="form-row flexrow {{class}}">
+<div class="etk-form-row flexrow {{class}}">
     <label for="{{id}}">{{label}}:</label>
     <input name="{{id}}" type="text" required=true value="{{value}}" />
 </div>
@@ -7,7 +7,7 @@
 
 <form class="form-group flexcol">
 
-    <div class="form-row flexrow">
+    <div class="etk-form-row flexrow">
         <label for="{{daysPerWeek.id}}">{{daysPerWeek.label}}:</label>
         <input name="{{daysPerWeek.id}}" type="number" min="{{daysPerWeek.min}}" max="{{daysPerWeek.max}}" required=true
             value="{{daysPerWeek.value}}" />
@@ -22,7 +22,7 @@
         {{/each}}
     </fieldset>
 
-    <footer class="sheet-footer flexrow button-container">
+    <footer class="sheet-footer flexrow etk-button-container">
         <button class="reset-all" type="button" name="reset" data-action="reset">
             <i class="fa-solid fa-undo"></i> {{localize "SETTINGS.Reset"}}
         </button>

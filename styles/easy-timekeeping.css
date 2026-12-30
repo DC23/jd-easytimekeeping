@@ -21,7 +21,7 @@
 }
 
 
-.form-row {
+.etk-form-row {
   margin: 5px;
 }
 
@@ -29,7 +29,7 @@
   margin-top: 5px;
 }
 
-.button-container {
+.etk-button-container {
   display: flex;
   gap: 10px;
   margin-top: 5px;
