@@ -51,6 +51,20 @@ export class Helpers {
         }
     }
 
+    /**
+     * Gets a colour setting, using the setting's registered default if it is blank.
+     * Foundry's ColorField allows blank colours, which are stored as null.
+     *
+     * @param {string} key The setting key, from SETTINGS
+     * @returns {Color|string} the colour to use, never null
+     */
+    static getColorSetting (key) {
+        return (
+            game.settings.get(MODULE_ID, key) ??
+            game.settings.settings.get(`${MODULE_ID}.${key}`).default
+        )
+    }
+
     static get timeDisplayMode () {
         return game.settings.get(MODULE_ID, SETTINGS.DISPLAY_24_HOUR_TIME) ? '24hour' : '12hour'
     }

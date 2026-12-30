@@ -434,35 +434,35 @@ export class UIPanel extends HandlebarsApplicationMixin(ApplicationV2) {
     }
 
     static get #uiBgColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.UI_BACKGROUND_COLOR)
+        return Helpers.getColorSetting(SETTINGS.UI_BACKGROUND_COLOR)
     }
 
     static get #uiTextColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.UI_TEXT_COLOR)
+        return Helpers.getColorSetting(SETTINGS.UI_TEXT_COLOR)
     }
 
     static get #clockFGColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.RADIAL_CLOCK_FG_COLOR)
+        return Helpers.getColorSetting(SETTINGS.RADIAL_CLOCK_FG_COLOR)
     }
 
     static get #clockBGColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.RADIAL_CLOCK_BG_COLOR)
+        return Helpers.getColorSetting(SETTINGS.RADIAL_CLOCK_BG_COLOR)
     }
 
     static get #clockSpokeColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.RADIAL_CLOCK_SPOKE_COLOR)
+        return Helpers.getColorSetting(SETTINGS.RADIAL_CLOCK_SPOKE_COLOR)
     }
 
     static get #timeStepButtonColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.UI_BUTTON_COLOR)
+        return Helpers.getColorSetting(SETTINGS.UI_BUTTON_COLOR)
     }
 
     static get #timeStepButtonHoveredColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.UI_BUTTON_HOVERED_COLOR)
+        return Helpers.getColorSetting(SETTINGS.UI_BUTTON_HOVERED_COLOR)
     }
 
     static get #timeStepButtonClickedColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.UI_BUTTON_CLICKED_COLOR)
+        return Helpers.getColorSetting(SETTINGS.UI_BUTTON_CLICKED_COLOR)
     }
 
     static get #smallTimeDelta () {
@@ -493,23 +493,23 @@ export class UIPanel extends HandlebarsApplicationMixin(ApplicationV2) {
     }
 
     static get #analogueClockDialColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.ANALOGUE_CLOCK_DIAL_COLOR)
+        return Helpers.getColorSetting(SETTINGS.ANALOGUE_CLOCK_DIAL_COLOR)
     }
 
     static get #analogueClockBorderColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.ANALOGUE_CLOCK_BORDER_COLOR)
+        return Helpers.getColorSetting(SETTINGS.ANALOGUE_CLOCK_BORDER_COLOR)
     }
 
     static get #analogueClockHourHandColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.ANALOGUE_CLOCK_HOUR_HAND_COLOR)
+        return Helpers.getColorSetting(SETTINGS.ANALOGUE_CLOCK_HOUR_HAND_COLOR)
     }
 
     static get #analogueClockMinuteHandColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.ANALOGUE_CLOCK_MINUTE_HAND_COLOR)
+        return Helpers.getColorSetting(SETTINGS.ANALOGUE_CLOCK_MINUTE_HAND_COLOR)
     }
 
     static get #analogueClockTickColor () {
-        return game.settings.get(MODULE_ID, SETTINGS.ANALOGUE_CLOCK_TICK_COLOR)
+        return Helpers.getColorSetting(SETTINGS.ANALOGUE_CLOCK_TICK_COLOR)
     }
 
     static get #uiFocusedOpacity () {
