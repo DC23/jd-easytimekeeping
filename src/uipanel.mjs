@@ -13,7 +13,7 @@ export class UIPanel extends HandlebarsApplicationMixin(ApplicationV2) {
     static ID = 'jd-et-uipanel'
     static DEFAULT_OPTIONS = {
         tag: 'div',
-        classes: ['ui-panel', 'fade-element', 'receive-pointer-events'],
+        classes: ['etk-ui-panel', 'etk-fade-element', 'etk-receive-pointer-events'],
         id: UIPanel.ID,
         window: {
             frame: false,
@@ -71,7 +71,7 @@ export class UIPanel extends HandlebarsApplicationMixin(ApplicationV2) {
         }
 
         const classes = UIPanel.DEFAULT_OPTIONS.classes
-        if (UIPanel.floatingPanel) classes.push('floating')
+        if (UIPanel.floatingPanel) classes.push('etk-floating')
 
         UIPanel.checkForAVPanel()
         const uiPanel = new UIPanel({
@@ -268,9 +268,9 @@ export class UIPanel extends HandlebarsApplicationMixin(ApplicationV2) {
      * Called when cosmetic settings have been changed
      */
     cosmeticSettingsChanged (render = true) {
-        this?.element?.style.setProperty('--background-color', UIPanel.#uiBgColor)
-        this?.element?.style.setProperty('--opacity-no-focus', UIPanel.#uiUnfocusedOpacity)
-        this?.element?.style.setProperty('--opacity-focus', UIPanel.#uiFocusedOpacity)
+        this?.element?.style.setProperty('--etk-background-color', UIPanel.#uiBgColor)
+        this?.element?.style.setProperty('--etk-opacity-no-focus', UIPanel.#uiUnfocusedOpacity)
+        this?.element?.style.setProperty('--etk-opacity-focus', UIPanel.#uiFocusedOpacity)
         if (render) this.render()
     }
 
@@ -410,10 +410,10 @@ export class UIPanel extends HandlebarsApplicationMixin(ApplicationV2) {
          * and when switching back to shown, process events again.
          */
         if (UIPanel.#hidden) {
-            this?.element?.classList.remove('receive-pointer-events')
+            this?.element?.classList.remove('etk-receive-pointer-events')
         } else {
-            if (!this?.element?.classList.contains('receive-pointer-events'))
-                this?.element?.classList.add('receive-pointer-events')
+            if (!this?.element?.classList.contains('etk-receive-pointer-events'))
+                this?.element?.classList.add('etk-receive-pointer-events')
         }
 
         this.cosmeticSettingsChanged(false)

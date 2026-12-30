@@ -1,5 +1,5 @@
 {{#*inline "checkboxPartial"}}
-<span class="checkbox-item">
+<span class="etk-checkbox-item">
     <label for="{{@key}}">{{@key}}</label>
     <input type="checkbox" name="{{@key}}" value="true" {{checked this}} />
 </span>
@@ -7,73 +7,67 @@
 
 <form class="flexcol">
     <div class="form-group">
-        <div class="grid-two-by-two">
+        <div class="etk-grid-two-by-two">
             {{!-- I guess I could factor this repeating pattern out into a partial, but meh! It's done now :) --}}
             <fieldset>
                 <legend>{{morningName}}</legend>
-                <div id="morning">
+                <div id="etk-morning">
                     {{#each morning}}
                     {{> checkboxPartial}}
                     {{/each}}
                 </div>
-                <div class="button-container">
-                    <button type="button" data-action="check" data-target="morning"
-                        id="btn-check-all-morning">{{localize
+                <div class="etk-button-container">
+                    <button type="button" data-action="check" data-target="etk-morning">{{localize
                         "JDTIMEKEEPING.Settings.CheckAll"}}</button>
-                    <button type="button" data-action="clear" data-target="morning"
-                        id="btn-clear-all-morning">{{localize
+                    <button type="button" data-action="clear" data-target="etk-morning">{{localize
                         "JDTIMEKEEPING.Settings.ClearAll"}}</button>
                 </div>
             </fieldset>
             <fieldset>
                 <legend>{{afternoonName}}</legend>
-                <div id="afternoon">
+                <div id="etk-afternoon">
                     {{#each afternoon}}
                     {{> checkboxPartial}}
                     {{/each}}
                 </div>
-                <div class="button-container">
-                    <button type="button" data-action="check" data-target="afternoon"
-                        id="btn-check-all-afternoon">{{localize
+                <div class="etk-button-container">
+                    <button type="button" data-action="check" data-target="etk-afternoon">{{localize
                         "JDTIMEKEEPING.Settings.CheckAll"}}</button>
-                    <button type="button" data-action="clear" data-target="afternoon"
-                        id="btn-clear-all-afternoon">{{localize
+                    <button type="button" data-action="clear" data-target="etk-afternoon">{{localize
                         "JDTIMEKEEPING.Settings.ClearAll"}}</button>
                 </div>
             </fieldset>
             <fieldset>
                 <legend>{{eveningName}}</legend>
-                <div id="evening">
+                <div id="etk-evening">
                     {{#each evening}}
                     {{> checkboxPartial}}
                     {{/each}}
                 </div>
-                <div class="button-container">
-                    <button type="button" data-action="check" data-target="evening"
-                        id="btn-check-all-evening">{{localize
+                <div class="etk-button-container">
+                    <button type="button" data-action="check" data-target="etk-evening">{{localize
                         "JDTIMEKEEPING.Settings.CheckAll"}}</button>
-                    <button type="button" data-action="clear" data-target="evening"
-                        id="btn-clear-all-evening">{{localize
+                    <button type="button" data-action="clear" data-target="etk-evening">{{localize
                         "JDTIMEKEEPING.Settings.ClearAll"}}</button>
                 </div>
             </fieldset>
             <fieldset>
                 <legend>{{nightName}}</legend>
-                <div id="night">
+                <div id="etk-night">
                     {{#each night}}
                     {{> checkboxPartial}}
                     {{/each}}
                 </div>
-                <div class="button-container">
-                    <button type="button" data-action="check" data-target="night" id="btn-check-all-night">{{localize
+                <div class="etk-button-container">
+                    <button type="button" data-action="check" data-target="etk-night">{{localize
                         "JDTIMEKEEPING.Settings.CheckAll"}}</button>
-                    <button type="button" data-action="clear" data-target="night" id="btn-clear-all-night">{{localize
+                    <button type="button" data-action="clear" data-target="etk-night">{{localize
                         "JDTIMEKEEPING.Settings.ClearAll"}}</button>
                 </div>
             </fieldset>
         </div>
     </div>
-    <footer class="sheet-footer button-container flexrow">
+    <footer class="sheet-footer etk-button-container flexrow">
         <button type="submit" name="submit">
             <i class="fa-solid fa-save"></i> {{localize "SETTINGS.Save"}}
         </button>

@@ -1,4 +1,4 @@
-.grid-two-by-two {
+.etk-grid-two-by-two {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   grid-template-rows: repeat(2, 1fr);
@@ -6,42 +6,42 @@
   margin-bottom: 7px;
 }
 
-.checkbox-item {
+.etk-checkbox-item {
   display: flex;
   align-items: center;
 }
 
-.checkbox-item label {
+.etk-checkbox-item label {
   width: 100px;
   text-align: right;
 }
 
-.checkbox-item input {
+.etk-checkbox-item input {
   margin-right: 10px;
 }
 
 
-.form-row {
+.etk-form-row {
   margin: 5px;
 }
 
-.margin-top {
+.etk-margin-top {
   margin-top: 5px;
 }
 
-.button-container {
+.etk-button-container {
   display: flex;
   gap: 10px;
   margin-top: 5px;
 }
 
-.receive-pointer-events {
+.etk-receive-pointer-events {
   pointer-events: initial;
 }
 
 
 
-.flex-align-center {
+.etk-flex-align-center {
   align-self: center;
 }
 
@@ -49,7 +49,7 @@
 /**
  * UI Panel specific styles
  */
-.ui-panel {
+.etk-ui-panel {
   /* Set the left and right margins to align with the player panel */
   margin-left: 15px;
   /* margin-right: 5px; */
@@ -59,7 +59,7 @@
   border: 1px solid black;
   padding: 0.2em;
 
-  background: var(--background-color);
+  background: var(--etk-background-color);
 
   display: flex;
   justify-content: center;
@@ -68,21 +68,21 @@
 }
 
 /* Fix window & scheme color */
-.ui-panel.floating {
-  /* background: var(--background-color); */
+.etk-ui-panel.etk-floating {
+  /* background: var(--etk-background-color); */
   background: black;
   padding: 0.1em;
   margin: 0;
 }
 
 [id^=jd-et-uipanel] .window-header {
-  /* background: var(--background-color); */
+  /* background: var(--etk-background-color); */
   background: black;
   border: 0px;
 }
 
 [id^=jd-et-uipanel] .window-content {
-  background: var(--background-color);
+  background: var(--etk-background-color);
   padding: 0.5rem;
   /*  It inherits 1rem, but it's too much. */
 }
@@ -93,35 +93,35 @@
 /**
  * Element fade when hovered/focused
  */
-.fade-element {
-  opacity: var(--opacity-focus);
+.etk-fade-element {
+  opacity: var(--etk-opacity-focus);
   transition: opacity 0.5s ease-in-out;
 }
 
 /**
  * Element fade when not hovered/focused
  */
-.fade-element:not(:hover) {
-  opacity: var(--opacity-no-focus);
+.etk-fade-element:not(:hover) {
+  opacity: var(--etk-opacity-no-focus);
 }
 
 /**
  * The GM buttons for time control
  */
-.time-button-container {
+.etk-time-button-container {
   i {
-    color: var(--color);
+    color: var(--etk-color);
   }
 
   i:hover {
-    color: var(--hover-color);
+    color: var(--etk-hover-color);
     transform: scale(1.4);
   }
 
   i:active {
-    color: var(--click-color);
+    color: var(--etk-click-color);
     transform: scale(0.9);
-    text-shadow: 0 0 8px var(--color);
+    text-shadow: 0 0 8px var(--etk-color);
   }
 }
 

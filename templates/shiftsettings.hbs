@@ -1,25 +1,25 @@
 <form class="form-group flexcol">
     <fieldset>
         <legend>{{localize "JDTIMEKEEPING.Settings.ShiftNames"}}:</legend>
-        <div class="form-row flexrow">
+        <div class="etk-form-row flexrow">
             <label for="morningName">{{localize "JDTIMEKEEPING.ShiftTimes.Morning"}}:</label>
             <input name="morningName" type="text" required=true value="{{morningName}}" />
         </div>
-        <div class="form-row flexrow">
+        <div class="etk-form-row flexrow">
             <label for="afternoonName">{{localize "JDTIMEKEEPING.ShiftTimes.Afternoon"}}:</label>
             <input name="afternoonName" type="text" required=true value="{{afternoonName}}" />
         </div>
-        <div class="form-row flexrow">
+        <div class="etk-form-row flexrow">
             <label for="eveningName">{{localize "JDTIMEKEEPING.ShiftTimes.Evening"}}:</label>
             <input name="eveningName" type="text" required=true value="{{eveningName}}" />
         </div>
-        <div class="form-row flexrow">
+        <div class="etk-form-row flexrow">
             <label for="nightName">{{localize "JDTIMEKEEPING.ShiftTimes.Night"}}:</label>
             <input name="nightName" type="text" required=true value="{{nightName}}" />
         </div>
     </fieldset>
 
-    <footer class="sheet-footer flexrow button-container">
+    <footer class="sheet-footer flexrow etk-button-container">
         <button class="reset-all" type="button" name="reset" data-action="reset">
             <i class="fa-solid fa-undo"></i> {{localize "SETTINGS.Reset"}}
         </button>
