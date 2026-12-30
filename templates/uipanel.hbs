@@ -1,19 +1,19 @@
 {{#*inline "timePartial"}}
 {{#if this}}
-<span id="timeofday" class="etk-timeofday flexrow flex0" style="color:{{color}};">
+<span class="etk-timeofday flexrow flex0" style="color:{{color}};">
     {{time}}
 </span>
 {{/if}}
 {{/inline}}
 
 {{!-- {{log this}} --}}
-<div class="et-time flexcol">
+<div class="etk-time flexcol">
     {{#if showTimeText}}
     {{> timePartial time=time color=textColor }}
     {{/if}}
 
     {{#with gameTurnData}}
-    <span id="dbtime" class="etk-timeofday flexrow flex0" style='color: {{textColor}};'>
+    <span class="etk-timeofday flexrow flex0" style='color: {{textColor}};'>
         {{#if days}}
         {{localize "JDTIMEKEEPING.Time.Day"}} {{days}}, {{gameTurnName}} {{turns}} <br />
         {{shiftName}} {{gameShiftName}}
@@ -23,7 +23,7 @@
     </span>
     {{/with}}
 
-    <div class="etk-clock-panel flex-align-center">
+    <div class="etk-clock-panel etk-flex-align-center">
         <div class="etk-clock-list flexrow">
             {{#each clocks as |clock|}}
             <div class="etk-clock-entry" data-tooltip="{{clock.name}}">
@@ -40,7 +40,7 @@
 
     {{!-- analogue clock --}}
     {{#if analogueClock.show}}
-    <div class="form-row flex-align-center">
+    <div class="form-row etk-flex-align-center">
         <div data-tooltip="{{analogueClock.hoverText}}">
             <div class="etk-analogue-clock" style="
                 --hour-rotation: {{analogueClock.hourRotation}}deg; 
@@ -61,7 +61,7 @@
     {{/if}}
 
     {{#if isGM}}
-    <span class="button-container flexrow time-button-container flex-align-center flex0"
+    <span class="button-container flexrow etk-time-button-container etk-flex-align-center flex0"
         style="--color: {{btn.color}}; --hover-color: {{btn.hoverColor}}; --click-color: {{btn.clickColor}};">
 
         <span data-tooltip="{{localize 'JDTIMEKEEPING.UI.reset'}}">

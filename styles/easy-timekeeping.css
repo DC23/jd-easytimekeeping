@@ -41,7 +41,7 @@
 
 
 
-.flex-align-center {
+.etk-flex-align-center {
   align-self: center;
 }
 
@@ -108,7 +108,7 @@
 /**
  * The GM buttons for time control
  */
-.time-button-container {
+.etk-time-button-container {
   i {
     color: var(--color);
   }
