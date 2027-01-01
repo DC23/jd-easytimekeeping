@@ -2,3 +2,5 @@
 /node_modules/
 tmp/
 /.vscode/
+.claude/
+skills-lock.json
