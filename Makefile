@@ -16,15 +16,15 @@ echo:
 	@echo $(ALL_DOC_FILES)
 
 lint:
-	documentation lint $(INPUT_FILES)
+	npx --no-install documentation lint $(INPUT_FILES)
 
 $(OUTPUT_DIR)%.md: $(INPUT_DIR)%.mjs
 	@echo "$^ --> $@"
-	documentation $(PUBLIC_API_OPTIONS) $^ > $@
+	npx --no-install documentation $(PUBLIC_API_OPTIONS) $^ > $@
 
 .PHONY: clean
 clean:
-	rm -f $(ALL_DOC_FILES)
+	node -e "process.argv.slice(1).forEach(f => fs.rmSync(f, { force: true }))" $(ALL_DOC_FILES)
 
 yml2ldb:
 	npm run pullYMLtoLDB --if-present

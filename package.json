@@ -4,6 +4,7 @@
     "pushLDBtoYML": "node ./tools/pushLDBtoYML.mjs"
   },
   "devDependencies": {
-    "@foundryvtt/foundryvtt-cli": "^1.0.3"
+    "@foundryvtt/foundryvtt-cli": "^1.0.3",
+    "documentation": "^14.0.3"
   }
 }
